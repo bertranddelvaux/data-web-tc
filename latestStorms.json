@@ -1,16 +1,16 @@
 {
     "current_storms": {
         "current_storms": [
-            "SH962027",
-            null
+            null,
+            "SH962027"
         ],
         "storms_shp": [
-            "SH962027",
-            null
+            null,
+            "SH962027"
         ],
         "windwater_shp": [
-            "SH962027",
-            null
+            null,
+            "SH962027"
         ]
     },
     "mpres_data": [
