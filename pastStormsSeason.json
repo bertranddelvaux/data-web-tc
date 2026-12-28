@@ -6179,6 +6179,40 @@
                 "time": "12:00",
                 "year": "2026"
             }
+        ],
+        "2027": [
+            {
+                "bbox": [
+                    45.1875,
+                    -16.5875,
+                    64.6042,
+                    -5.0125
+                ],
+                "date": "2026-11-03",
+                "id": "SH032027",
+                "losses": "mpres_data/postevent/taos_swio30s_ofcl_windwater_nc/SH032027_losses_adm.json",
+                "nc": "mpres_data/postevent/taos_swio30s_ofcl_windwater_nc/taostc_SH032027_JTWC_SLOSH.geojson",
+                "shp": "mpres_data/postevent/taos_swio30s_ofcl_windwater_shp/taos_swio30s_ofcl_windwater_shp_SH032027.geojson",
+                "storm_name": "THREE",
+                "time": "18:00",
+                "year": "2027"
+            },
+            {
+                "bbox": [
+                    45.1958,
+                    -9.0708,
+                    60.3125,
+                    -1.4042
+                ],
+                "date": "2026-10-18",
+                "id": "SH022027",
+                "losses": "mpres_data/postevent/taos_swio30s_ofcl_windwater_nc/SH022027_losses_adm.json",
+                "nc": "mpres_data/postevent/taos_swio30s_ofcl_windwater_nc/taostc_SH022027_JTWC_SLOSH.geojson",
+                "shp": "mpres_data/postevent/taos_swio30s_ofcl_windwater_shp/taos_swio30s_ofcl_windwater_shp_SH022027.geojson",
+                "storm_name": "AGUEDA",
+                "time": "12:00",
+                "year": "2027"
+            }
         ]
     }
 }

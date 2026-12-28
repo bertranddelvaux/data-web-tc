@@ -1,16 +1,16 @@
 {
     "current_storms": {
         "current_storms": [
-            null,
-            "SH962027"
+            "SH962027",
+            null
         ],
         "storms_shp": [
-            null,
-            "SH962027"
+            "SH962027",
+            null
         ],
         "windwater_shp": [
-            null,
-            "SH962027"
+            "SH962027",
+            null
         ]
     },
     "mpres_data": [
@@ -362,6 +362,27 @@
         },
         {
             "bbox": [
+                45.1875,
+                -16.5875,
+                64.6042,
+                -5.0125
+            ],
+            "bbox_15as": [
+                45.0812,
+                -16.6479,
+                64.8229,
+                -4.8604
+            ],
+            "id": "SH032027",
+            "losses": "mpres_data/postevent/taos_swio30s_ofcl_windwater_nc/SH032027_losses_adm.json",
+            "losses_15as": "mpres_data/postevent/ofcl_15as_nc/SH032027_losses_adm.json",
+            "nc": "mpres_data/postevent/taos_swio30s_ofcl_windwater_nc/taostc_SH032027_JTWC_SLOSH.geojson",
+            "nc_15as": "mpres_data/postevent/ofcl_15as_nc/SH032027_JTWC_SLOSH.geojson",
+            "shp": "mpres_data/postevent/taos_swio30s_ofcl_windwater_shp/taos_swio30s_ofcl_windwater_shp_SH032027.geojson",
+            "storm_name": "THREE"
+        },
+        {
+            "bbox": [
                 50.1,
                 -34.8,
                 62.7,
@@ -482,6 +503,27 @@
             "nc": "mpres_data/postevent/taos_swio30s_ofcl_windwater_nc/taostc_SH032023_JTWC_SLOSH.geojson",
             "shp": "mpres_data/postevent/taos_swio30s_ofcl_windwater_shp/taos_swio30s_ofcl_windwater_shp_SH032023.geojson",
             "storm_name": "BALITA"
+        },
+        {
+            "bbox": [
+                45.1958,
+                -9.0708,
+                60.3125,
+                -1.4042
+            ],
+            "bbox_15as": [
+                44.9021,
+                -9.1771,
+                60.3063,
+                -1.4021
+            ],
+            "id": "SH022027",
+            "losses": "mpres_data/postevent/taos_swio30s_ofcl_windwater_nc/SH022027_losses_adm.json",
+            "losses_15as": "mpres_data/postevent/ofcl_15as_nc/SH022027_losses_adm.json",
+            "nc": "mpres_data/postevent/taos_swio30s_ofcl_windwater_nc/taostc_SH022027_JTWC_SLOSH.geojson",
+            "nc_15as": "mpres_data/postevent/ofcl_15as_nc/SH022027_JTWC_SLOSH.geojson",
+            "shp": "mpres_data/postevent/taos_swio30s_ofcl_windwater_shp/taos_swio30s_ofcl_windwater_shp_SH022027.geojson",
+            "storm_name": "AGUEDA"
         },
         {
             "bbox": [

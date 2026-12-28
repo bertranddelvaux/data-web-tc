@@ -1,0 +1,5 @@
+tc_season,atcf_id,storm_name,jtwc_start_time,jtwc_end_time,tech,adm0_name,adm0_code,adm1_name,adm1_code,adm2_name,adm2_code,population,loss,wind_cat
+2027,SH032027,THREE,2026-11-03 18:00,2026-11-10 00:00,JTWC,Madagascar,MDG,Antsiranana,MDG.2_1,Diana,MDG.2.1_1,304686,13725.733655332906,"{0: 296615, 1: 8071}"
+2027,SH032027,THREE,2026-11-03 18:00,2026-11-10 00:00,JTWC,Madagascar,MDG,Antsiranana,MDG.2_1,Sava,MDG.2.2_1,440645,7587.630898371068,"{0: 438902, 1: 1743}"
+2027,SH032027,THREE,2026-11-03 18:00,2026-11-10 00:00,JTWC,Madagascar,MDG,Mahajanga,MDG.4_1,Sofia,MDG.4.4_1,11658,1.7642513533270676,{0: 11658}
+2027,SH032027,THREE,2026-11-03 18:00,2026-11-10 00:00,JTWC,Seychelles,SYC,Outer Islands,SYC.20_1,,No Adm2,44,0.0688438475678926,{0: 44}

@@ -198,6 +198,20 @@
         },
         {
             "bbox": [
+                44.9021,
+                -9.1771,
+                60.3063,
+                -1.4021
+            ],
+            "date": "2026-10-18",
+            "id": "SH022027",
+            "losses": "mpres_data/postevent/ofcl_15as_nc/SH022027_losses_adm.json",
+            "nc": "mpres_data/postevent/ofcl_15as_nc/SH022027_JTWC_SLOSH.geojson",
+            "shp": "mpres_data/postevent/taos_swio30s_ofcl_windwater_shp/taos_swio30s_ofcl_windwater_shp_SH022027.geojson",
+            "storm_name": "AGUEDA"
+        },
+        {
+            "bbox": [
                 52.0521,
                 -25.9771,
                 71.4646,
@@ -1147,6 +1161,20 @@
             "nc": "mpres_data/postevent/ofcl_15as_nc/taostc_SH032018_OFCL_SLOSH.geojson",
             "shp": "jtwc_history/2018/taostc_SH032018_BEST_SLOSH.geojson",
             "storm_name": "AVA"
+        },
+        {
+            "bbox": [
+                45.0812,
+                -16.6479,
+                64.8229,
+                -4.8604
+            ],
+            "date": "2026-11-03",
+            "id": "SH032027",
+            "losses": "mpres_data/postevent/ofcl_15as_nc/SH032027_losses_adm.json",
+            "nc": "mpres_data/postevent/ofcl_15as_nc/SH032027_JTWC_SLOSH.geojson",
+            "shp": "mpres_data/postevent/taos_swio30s_ofcl_windwater_shp/taos_swio30s_ofcl_windwater_shp_SH032027.geojson",
+            "storm_name": "THREE"
         },
         {
             "bbox": [
