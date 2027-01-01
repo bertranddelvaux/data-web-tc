@@ -1,0 +1,4 @@
+tc_season,atcf_id,storm_name,jtwc_start_time,jtwc_end_time,tech,adm0_name,adm0_code,adm1_name,adm1_code,population,loss,wind_cat
+2026,SH152026,EWETSE,2026-01-19 12:00,2026-01-21 18:00,JTWC,Madagascar,MDG,Fianarantsoa,MDG.3_1,241988,37218.013466123026,"{0: 180582, 1: 61406}"
+2026,SH152026,EWETSE,2026-01-19 12:00,2026-01-21 18:00,JTWC,Madagascar,MDG,Toliary,MDG.6_1,2512667,12050447.150940107,"{0: 670126, 1: 1063142, 2: 779170, 3: 229}"
+2026,SH152026,EWETSE,2026-01-19 12:00,2026-01-21 18:00,JTWC,Mozambique,MOZ,Inhambane,MOZ.3_1,713084,17936.011042223257,{0: 713084}

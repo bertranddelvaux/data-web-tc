@@ -968,6 +968,20 @@
         },
         {
             "bbox": [
+                33.2021,
+                -28.9729,
+                47.6104,
+                -20.2146
+            ],
+            "date": "2026-01-19",
+            "id": "SH152026",
+            "losses": "mpres_data/postevent/ofcl_15as_nc/SH152026_losses_adm.json",
+            "nc": "mpres_data/postevent/ofcl_15as_nc/SH152026_JTWC_SLOSH.geojson",
+            "shp": "mpres_data/postevent/taos_swio30s_ofcl_windwater_shp/taos_swio30s_ofcl_windwater_shp_SH152026.geojson",
+            "storm_name": "EWETSE"
+        },
+        {
+            "bbox": [
                 37.4771,
                 -33.6312,
                 73.2271,

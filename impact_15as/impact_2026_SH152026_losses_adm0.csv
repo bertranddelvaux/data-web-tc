@@ -1,0 +1,3 @@
+tc_season,atcf_id,storm_name,jtwc_start_time,jtwc_end_time,tech,adm0_name,adm0_code,population,loss,wind_cat
+2026,SH152026,EWETSE,2026-01-19 12:00,2026-01-21 18:00,JTWC,Madagascar,MDG,2754655,12087665.164406229,"{0: 850708, 1: 1124548, 2: 779170, 3: 229}"
+2026,SH152026,EWETSE,2026-01-19 12:00,2026-01-21 18:00,JTWC,Mozambique,MOZ,713084,17936.011042223257,{0: 713084}
