@@ -396,6 +396,20 @@
         },
         {
             "bbox": [
+                54.8625,
+                -34.0542,
+                81.4125,
+                -10.9
+            ],
+            "id": "SH142026",
+            "losses": "mpres_data/postevent/taos_swio30s_ofcl_windwater_nc/SH142026_losses_adm.json",
+            "losses_15as": "mpres_data/postevent/ofcl_15as_nc/SH142026_losses_adm.json",
+            "nc": "mpres_data/postevent/taos_swio30s_ofcl_windwater_nc/taostc_SH142026_JTWC_SLOSH.geojson",
+            "shp": "mpres_data/postevent/taos_swio30s_ofcl_windwater_shp/taos_swio30s_ofcl_windwater_shp_SH142026.geojson",
+            "storm_name": "DUDZAI"
+        },
+        {
+            "bbox": [
                 48.5375,
                 -22.6208,
                 114.8958,

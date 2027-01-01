@@ -1,1 +1,5 @@
 tc_season,atcf_id,storm_name,jtwc_start_time,jtwc_end_time,tech,adm0_name,adm0_code,adm1_name,adm1_code,adm2_name,adm2_code,population,loss,wind_cat
+2026,SH142026,DUDZAI,2026-01-06 18:00,2026-01-21 12:00,JTWC,Mauritius,MUS,Black River,MUS.2_1,,No Adm2,199,0.13393458335899877,{0: 199}
+2026,SH142026,DUDZAI,2026-01-06 18:00,2026-01-21 12:00,JTWC,Mauritius,MUS,Grand Port,MUS.4_1,,No Adm2,816,2.617132179904975,{0: 816}
+2026,SH142026,DUDZAI,2026-01-06 18:00,2026-01-21 12:00,JTWC,Mauritius,MUS,Rodriguez,MUS.10_1,,No Adm2,13182,4105461.9599654125,"{1: 6267, 2: 6915}"
+2026,SH142026,DUDZAI,2026-01-06 18:00,2026-01-21 12:00,JTWC,Mauritius,MUS,Savanne,MUS.12_1,,No Adm2,2081,2.088908083317816,{0: 2081}
